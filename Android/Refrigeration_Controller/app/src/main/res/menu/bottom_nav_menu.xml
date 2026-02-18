@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/controlFragment"
+        android:icon="@drawable/ic_control"
+        android:title="Control" />
+
+    <item
+        android:id="@+id/monitoringFragment"
+        android:icon="@drawable/ic_monitoring"
+        android:title="Monitoring" />
+</menu>

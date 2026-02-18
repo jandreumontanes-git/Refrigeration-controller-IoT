@@ -1,0 +1,25 @@
+# MQTT Broker databases
+**/mosquitto/data/*.db
+**/mosquitto/data/*.db-journal
+
+# Node-Red data (runtime state)
+**/node-red/data/
+
+# Docker volumes
+**/volumes/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.class
+*.apk
+*.aab

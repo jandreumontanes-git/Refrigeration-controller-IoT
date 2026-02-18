@@ -1,0 +1,434 @@
+[
+    {
+        "id": "d01f0dfbd826f132",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "[\n    {\n        \"id\": \"group_monitor_graphs\",\n        \"type\": \"ui_group\",\n        \"name\": \"Monitorización del Sistema\",\n        \"tab\": \"tab_dashboard_pc\",\n        \"order\": 1,\n        \"disp\": true,\n        \"width\": \"6\",\n        \"collapse\": false\n    },\n    {\n        \"id\": \"chart_temp_line\",\n        \"type\": \"ui_chart\",\n        \"z\": \"flow_graphs\",\n        \"name\": \"Gráfica Temp\",\n        \"group\": \"group_monitor_graphs\",\n        \"order\": 1,\n        \"width\": \"6\",\n        \"height\": \"4\",\n        \"label\": \"Temperatura CPU (°C)\",\n        \"chartType\": \"line\",\n        \"legend\": \"false\",\n        \"xformat\": \"auto\",\n        \"interpolate\": \"linear\",\n        \"nodata\": \"\",\n        \"dot\": false,\n        \"ymin\": \"0\",\n        \"ymax\": \"120\",\n        \"removeOlder\": \"25\",\n        \"removeOlderPoints\": \"\",\n        \"removeOlderUnit\": \"1\",\n        \"cutout\": 0,\n        \"useOneColor\": true,\n        \"useUTC\": false,\n        \"colors\": [\n            \"#00ff00\",\n            \"#aec7e8\",\n            \"#ff7f0e\",\n            \"#2ca02c\",\n            \"#98df8a\",\n            \"#d62728\",\n            \"#ff9896\",\n            \"#9467bd\",\n            \"#c5b0d5\"\n        ],\n        \"outputs\": 1,\n        \"useDifferentColor\": false,\n        \"className\": \"\",\n        \"x\": 420,\n        \"y\": 100,\n        \"wires\": [\n            []\n        ]\n    },\n    {\n        \"id\": \"chart_rpm_line\",\n        \"type\": \"ui_chart\",\n        \"z\": \"flow_graphs\",\n        \"name\": \"Gráfica RPM\",\n        \"group\": \"group_monitor_graphs\",\n        \"order\": 2,\n        \"width\": \"6\",\n        \"height\": \"4\",\n        \"label\": \"Ventilador (RPM)\",\n        \"chartType\": \"line\",\n        \"legend\": \"false\",\n        \"xformat\": \"auto\",\n        \"interpolate\": \"linear\",\n        \"nodata\": \"\",\n        \"dot\": false,\n        \"ymin\": \"0\",\n        \"ymax\": \"5000\",\n        \"removeOlder\": \"25\",\n        \"removeOlderPoints\": \"\",\n        \"removeOlderUnit\": \"1\",\n        \"cutout\": 0,\n        \"useOneColor\": true,\n        \"useUTC\": false,\n        \"colors\": [\n            \"#00ff00\",\n            \"#aec7e8\",\n            \"#ff7f0e\",\n            \"#2ca02c\",\n            \"#98df8a\",\n            \"#d62728\",\n            \"#ff9896\",\n            \"#9467bd\",\n            \"#c5b0d5\"\n        ],\n        \"outputs\": 1,\n        \"useDifferentColor\": false,\n        \"className\": \"\",\n        \"x\": 420,\n        \"y\": 220,\n        \"wires\": [\n            []\n        ]\n    }\n]",
+        "env": []
+    },
+    {
+        "id": "2ce4d6582cabe3be",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#0eb8c0",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Ref Dashboard",
+            "hideToolbar": "true",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 0,
+                "gy": 0,
+                "cx": 0,
+                "cy": 0,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "tab_dashboard_pc",
+        "type": "ui_tab",
+        "name": "TempOS",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "tab_dashboard",
+        "type": "ui_tab",
+        "name": "Dashboard PC",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "group_monitor_graphs",
+        "type": "ui_group",
+        "name": "Monitorización del Sistema",
+        "tab": "tab_dashboard_pc",
+        "order": 2,
+        "disp": false,
+        "width": "7",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "mqtt_broker_local",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Docker",
+        "broker": "mosquitto",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": ""
+    },
+    {
+        "id": "group_monitor",
+        "type": "ui_group",
+        "name": "Monitorización",
+        "tab": "tab_dashboard",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "5fe6f94d5471cb9b",
+        "type": "ui_group",
+        "name": "Group 1",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "df4ba1e5e0536ddb",
+        "type": "ui_group",
+        "name": "Cabecera",
+        "tab": "tab_dashboard_pc",
+        "order": 1,
+        "disp": false,
+        "width": "7",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "fc0b5b9b8f7baec5",
+        "type": "ui_group",
+        "name": "Status",
+        "tab": "tab_dashboard_pc",
+        "order": 3,
+        "disp": false,
+        "width": "7",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "mqtt_in_rpm_graph",
+        "type": "mqtt in",
+        "z": "d01f0dfbd826f132",
+        "name": "RPM Fan",
+        "topic": "sensor/rpm",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 300,
+        "wires": [
+            [
+                "164480e3aed043d5",
+                "e31f98dd325c3951"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_in_temp_graph",
+        "type": "mqtt in",
+        "z": "d01f0dfbd826f132",
+        "name": "Temp Portátil",
+        "topic": "sensor/temperaturaP",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 180,
+        "wires": [
+            [
+                "af8cb6a2e8853b60",
+                "e31f98dd325c3951"
+            ]
+        ]
+    },
+    {
+        "id": "af8cb6a2e8853b60",
+        "type": "ui_chart",
+        "z": "d01f0dfbd826f132",
+        "name": "Gráfica Temp",
+        "group": "group_monitor_graphs",
+        "order": 1,
+        "width": "0",
+        "height": "0",
+        "label": "Temp CPU",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "100",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "1",
+        "cutout": 0,
+        "useOneColor": true,
+        "useUTC": false,
+        "colors": [
+            "#00ff00",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "164480e3aed043d5",
+        "type": "ui_chart",
+        "z": "d01f0dfbd826f132",
+        "name": "Gráfica RPM",
+        "group": "group_monitor_graphs",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Ventilador",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "5000",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "1",
+        "cutout": 0,
+        "useOneColor": true,
+        "useUTC": false,
+        "colors": [
+            "#00ff00",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3ef9c1bb79d2ac4f",
+        "type": "mqtt in",
+        "z": "d01f0dfbd826f132",
+        "name": "Umbral Adviser",
+        "topic": "sensor/umbral",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 180,
+        "y": 460,
+        "wires": [
+            [
+                "eb2d49191ed54b12",
+                "e31f98dd325c3951"
+            ]
+        ]
+    },
+    {
+        "id": "eb2d49191ed54b12",
+        "type": "debug",
+        "z": "d01f0dfbd826f132",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "b9026eb4bdf26c78",
+        "type": "ui_template",
+        "z": "d01f0dfbd826f132",
+        "group": "df4ba1e5e0536ddb",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<div\n    style=\"display: flex; justify-content: space-between; align-items: center; padding: 10px; background-color: #333; color: #00FF00;\">\n    <h3 style=\"margin: 0;\">TempOS - Monitor</h3>\n    <div style=\"text-align: right;\">\n        <div id=\"date\" style=\"font-size: 1.2em;\"></div>\n        <div id=\"time\" style=\"font-size: 1em; color: #aaa;\"></div>\n    </div>\n</div>\n<script>\n    (function(scope) {\n        function updateTime() {\n            var now = new Date();\n            var dateStr = now.toLocaleDateString();\n            var timeStr = now.toLocaleTimeString();\n            document.getElementById(\"date\").innerText = dateStr;\n            document.getElementById(\"time\").innerText = timeStr;\n        }\n        updateTime(); // Actualizar al cargar\n        setInterval(updateTime, 1000); // Actualizar cada segundo\n    })(scope);\n</script>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 440,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e31f98dd325c3951",
+        "type": "ui_template",
+        "z": "d01f0dfbd826f132",
+        "group": "fc0b5b9b8f7baec5",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<div class=\"footer-wrap\">\n    \n    <div class=\"stat-item\">\n        <div class=\"stat-label\">Temperatura</div>\n        <div class=\"stat-val\" id=\"val-temp\">-- °C</div>\n    </div>\n\n    <div class=\"stat-item\">\n        <div class=\"stat-label\">RPM</div>\n        <div class=\"stat-val rpm-color\" id=\"val-rpm\">-- rpm</div>\n    </div>\n\n    <div class=\"led-item\">\n        <div id=\"led-circle\" class=\"led-green\"></div>\n        <div id=\"led-text\">OK</div>\n    </div>\n\n</div>\n\n<script>\n(function(scope) {\n    scope.$watch('msg', function(msg) {\n        if (!msg) return;\n        \n        if (msg.topic.includes(\"temperatura\")) {\n            document.getElementById(\"val-temp\").innerText = msg.payload + \" °C\";\n        }\n        if (msg.topic.includes(\"rpm\")) {\n            document.getElementById(\"val-rpm\").innerText = msg.payload + \" rpm\";\n        }\n        if (msg.topic.includes(\"umbral\")) {\n            var led = document.getElementById(\"led-circle\");\n            var txt = document.getElementById(\"led-text\");\n            if (msg.payload == \"1\" || msg.payload == 1) {\n                led.className = \"led-red-blink\";\n                txt.innerText = \"ALERTA\";\n                txt.style.color = \"red\";\n            } else {\n                led.className = \"led-green\";\n                txt.innerText = \"OK\";\n                txt.style.color = \"#00FF00\";\n            }\n        }\n    });\n})(scope);\n</script>\n\n<style>\n    /* Contenedor Flex que ocupa el 100% */\n    .footer-wrap {\n        display: flex;\n        width: 100%;\n        height: 100%;\n        justify-content: space-between;\n        gap: 8px; /* Espacio entre cajas */\n    }\n\n    /* Cajas de Temp y RPM: Crecen para llenar espacio (flex: 1) */\n    .stat-item {\n        flex: 1; \n        background-color: #222;\n        border: 1px solid #444;\n        border-radius: 4px;\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        justify-content: center;\n        padding: 5px;\n    }\n\n    /* Caja del LED: Tamaño fijo, no crece */\n    .led-item {\n        flex: 0 0 70px; /* Ancho fijo de 70px */\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        justify-content: center;\n    }\n\n    .stat-label { font-size: 12px; color: #aaa; }\n    .stat-val { font-size: 18px; font-weight: bold; color: #00FF00; white-space: nowrap;}\n    .rpm-color { color: #00FF00; }\n\n    /* Estilos LED */\n    #led-circle { width: 20px; height: 20px; border-radius: 50%; margin-bottom: 2px;}\n    #led-text { font-size: 10px; color: #aaa; }\n    .led-green { background-color: #00FF00; box-shadow: 0 0 5px #00FF00; }\n    .led-red-blink { background-color: red; animation: blink 0.5s infinite; }\n    @keyframes blink { 50% { opacity: 0; } }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 440,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fb0c693004f296d4",
+        "type": "ui_template",
+        "z": "d01f0dfbd826f132",
+        "group": "df4ba1e5e0536ddb",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    /* 1. OCULTAR EJES (Números X e Y) */\n    .nr-dashboard-chart .axis {\n        display: none !important;\n    }\n\n    /* 2. OCULTAR REJILLA (Las líneas grises de fondo) */\n    .nr-dashboard-chart .grid line {\n        display: none !important;\n    }\n    .nr-dashboard-chart .grid path {\n        display: none !important;\n    }\n\n    /* 3. QUITAR MÁRGENES (Para que la línea ocupe todo el cuadro) */\n    .nr-dashboard-chart svg {\n        margin: 0 !important;\n        padding: 0 !important;\n        /* Truco para estirar la gráfica y comerse el hueco de los ejes */\n        width: 105% !important; \n        margin-left: -2% !important;\n    }\n    \n    /* 4. FONDO TRANSPARENTE (Por si acaso) */\n    .nr-dashboard-chart rect {\n        fill: transparent !important;\n    }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 440,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    }
+]
